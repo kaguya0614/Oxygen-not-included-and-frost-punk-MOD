@@ -1,0 +1,12 @@
+.oni-refs/
+bin/
+obj/
+src/bin/
+src/obj/
+.vs/
+*.user
+*.suo
+*.pdb
+dist/
+packages/
+tools/*.exe

@@ -1,0 +1,788 @@
+msgid ""
+msgstr ""
+"Application: Oxygen Not Included\n"
+"POT Version: 2.0\n"
+"Language: zh_Hant\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+
+#. === BUILDINGS ===
+
+msgctxt "STRINGS.BUILDINGS.PREFABS.FROSTHEARTH_EXPEDITIONBRAZIER.NAME"
+msgid "<link=\"FROSTHEARTH_EXPEDITIONBRAZIER\">Expedition Brazier</link>"
+msgstr "<link=\"FROSTHEARTH_EXPEDITIONBRAZIER\">前哨燃火盆</link>"
+
+msgctxt "STRINGS.BUILDINGS.PREFABS.FROSTHEARTH_EXPEDITIONBRAZIER.DESC"
+msgid "A rugged off-grid fire pit built for pushing into frozen, pitch-black tunnels. Burns Wood, Coal, or Tallow using surrounding Oxygen."
+msgstr "專為深入冰封黑暗礦道而設計的無電落地火盆，可燃燒木材、煤炭或動物油脂，並消耗周圍的氧氣。"
+
+msgctxt "STRINGS.BUILDINGS.PREFABS.FROSTHEARTH_EXPEDITIONBRAZIER.EFFECT"
+msgid "Consumes selected solid fuel and ambient <link=\"OXYGEN\">Oxygen</link> to radiate local warmth and cast a protective circle of light, emitting <link=\"CARBONDIOXIDE\">Carbon Dioxide</link>.\n\nIf surrounding Oxygen runs dry, the flame suffocates and must be manually relit by a Duplicant."
+msgstr "消耗選定固體燃料與周圍<link=\"OXYGEN\">氧氣</link>，提供局部取暖與防黑暗安全光圈，並排放<link=\"CARBONDIOXIDE\">二氧化碳</link>。\n\n若周圍氧氣耗盡，火盆將窒息熄滅，且必須由複製人親自前往手動重新點火。"
+
+msgctxt "STRINGS.BUILDINGS.PREFABS.FROSTHEARTH_ICEMELTERT0.NAME"
+msgid "<link=\"FROSTHEARTH_ICEMELTERT0\">Crude Ice Melter (T0)</link>"
+msgstr "<link=\"FROSTHEARTH_ICEMELTERT0\">原始融冰鍋（T0）</link>"
+
+msgctxt "STRINGS.BUILDINGS.PREFABS.FROSTHEARTH_ICEMELTERT0.DESC"
+msgid "A primitive wood- or coal-fired cauldron for melting dug-up Ceres ice directly into liquid pipes without electricity."
+msgstr "免電燃木／燃煤的原始融冰鍋，能把谷神星挖出的固體冰塊直接融化並輸入液體管道。"
+
+msgctxt "STRINGS.BUILDINGS.PREFABS.FROSTHEARTH_ICEMELTERT0.EFFECT"
+msgid "Burns Wood or Coal with ambient <link=\"OXYGEN\">Oxygen</link> to melt filtered solid ice (1.5 kg/s) into piped liquid output, casting small firelight while active.\n\nOutputs chilly liquid near freezing; uninsulated pipes may burst. Suffocates without Oxygen and requires manual relighting."
+msgstr "燃燒木材或煤炭並消耗周圍<link=\"OXYGEN\">氧氣</link>，將勾選的固體冰塊融化（1.5 公斤/秒）並直接排入液管，燃燒時透出小範圍爐火微光。\n\n出水溫度貼近冰點，未接保溫管可能結冰爆管；缺氧熄滅後須複製人手動重新點火。"
+
+msgctxt "STRINGS.BUILDINGS.PREFABS.FROSTHEARTH_ICEMELTERT1.NAME"
+msgid "<link=\"FROSTHEARTH_ICEMELTERT1\">Combustion Ice Melter (T1)</link>"
+msgstr "<link=\"FROSTHEARTH_ICEMELTERT1\">強化燃燒融冰爐（T1）</link>"
+
+msgctxt "STRINGS.BUILDINGS.PREFABS.FROSTHEARTH_ICEMELTERT1.DESC"
+msgid "A reinforced combustion furnace with larger ice capacity, automation control, and faster melting for growing colonies."
+msgstr "加大冰槽與自動化控制的強化燃燒融冰爐，支援木材、煤炭與動物油脂，提供穩定中速液管融冰。"
+
+msgctxt "STRINGS.BUILDINGS.PREFABS.FROSTHEARTH_ICEMELTERT1.EFFECT"
+msgid "Burns Wood, Coal, or Tallow with ambient <link=\"OXYGEN\">Oxygen</link> to melt filtered solid ice (3.5 kg/s) into piped liquid output, casting 3-tile firelight while active.\n\nRequires manual relighting if Oxygen or fuel runs out."
+msgstr "燃燒木材、煤炭或動物油脂並消耗周圍<link=\"OXYGEN\">氧氣</link>，以 3.5 公斤/秒將勾選冰種融化輸入液管，燃燒時透出 3 格爐火微光。\n\n缺氧或斷料熄滅後須複製人手動重新點火。"
+
+msgctxt "STRINGS.BUILDINGS.PREFABS.FROSTHEARTH_ICEMELTERT2.NAME"
+msgid "<link=\"FROSTHEARTH_ICEMELTERT2\">Electric Ice Melter (T2)</link>"
+msgstr "<link=\"FROSTHEARTH_ICEMELTERT2\">電熱融冰機（T2）</link>"
+
+msgctxt "STRINGS.BUILDINGS.PREFABS.FROSTHEARTH_ICEMELTERT2.DESC"
+msgid "An enclosed resistive heating chamber that melts ice cleanly using electricity — no Oxygen consumption or exhaust gas."
+msgstr "以電力驅動的密閉式電熱融冰機，不消耗氧氣也不排放廢氣，可安全建於密閉冰庫內。"
+
+msgctxt "STRINGS.BUILDINGS.PREFABS.FROSTHEARTH_ICEMELTERT2.EFFECT"
+msgid "Consumes 360 W power to melt filtered solid ice (5.0 kg/s) directly into liquid pipes. Safe for sealed cold vaults; does not emit open-flame light."
+msgstr "消耗 360 瓦電力，以 5.0 公斤/秒將勾選冰種融化並直接輸入液體管道。無明火亦無照明，適合密閉環境作業。"
+
+msgctxt "STRINGS.BUILDINGS.PREFABS.FROSTHEARTH_ICEMELTERT3.NAME"
+msgid "<link=\"FROSTHEARTH_ICEMELTERT3\">Waste-Heat Ice Melter (T3)</link>"
+msgstr "<link=\"FROSTHEARTH_ICEMELTERT3\">廢熱熱交換融冰機（T3）</link>"
+
+msgctxt "STRINGS.BUILDINGS.PREFABS.FROSTHEARTH_ICEMELTERT3.DESC"
+msgid "An energy-conserving heat exchanger that harnesses hot liquid from Thermal Scavengers or heating loops to melt mountains of ice on minimal power."
+msgstr "遵守能量守恆的管網熱交換融冰站，抽取高溫液管或廢熱熱泵迴路的熱量來高效融化大量冰塊。"
+
+msgctxt "STRINGS.BUILDINGS.PREFABS.FROSTHEARTH_ICEMELTERT3.EFFECT"
+msgid "Uses only 90 W power and extracts heat from an incoming hot liquid pipe (returning cooled liquid via its secondary output) to melt up to 8.0 kg/s of filtered ice."
+msgstr "僅需 90 瓦低電力，自左側接入高溫液體並由右側次要液口回送降溫後的液體，將熱量直接轉移給冰塊，最高可達 8.0 公斤/秒融冰輸出。"
+
+msgctxt "STRINGS.BUILDINGS.PREFABS.FROSTHEARTH_ICEMELTERT4.NAME"
+msgid "<link=\"FROSTHEARTH_ICEMELTERT4\">Arc Ice Melter Core (T4)</link>"
+msgstr "<link=\"FROSTHEARTH_ICEMELTERT4\">電弧融冰核心（T4）</link>"
+
+msgctxt "STRINGS.BUILDINGS.PREFABS.FROSTHEARTH_ICEMELTERT4.DESC"
+msgid "An industrial high-energy arc melter fed directly by Conveyor Rails with full-pipe output and precision temperature control."
+msgstr "後期工業級高能電弧融冰核心，支援運輸軌直接進冰、10 公斤/秒滿管輸出與自訂出水溫度。"
+
+msgctxt "STRINGS.BUILDINGS.PREFABS.FROSTHEARTH_ICEMELTERT4.EFFECT"
+msgid "Accepts ice via Conveyor Rail or Duplicants, melting up to 10.0 kg/s (full liquid pipe) at a player-configured target temperature (5°C to 40°C)."
+msgstr "消耗 960 瓦電力，可由運輸軌直接灌入冰塊並以 10.0 公斤/秒滿管輸出，出水溫度可於 5°C 至 40°C 自由設定。"
+
+msgctxt "STRINGS.BUILDINGS.PREFABS.FROSTHEARTH_THERMALCORET1.NAME"
+msgid "<link=\"FROSTHEARTH_THERMALCORET1\">Solid Thermal Core (T1)</link>"
+msgstr "<link=\"FROSTHEARTH_THERMALCORET1\">燃煤／木能量塔（T1）</link>"
+
+msgctxt "STRINGS.BUILDINGS.PREFABS.FROSTHEARTH_THERMALCORET1.DESC"
+msgid "The towering solid-fuel heart of a frozen colony, radiating direct 360° air warmth through interior floors and casting bright light."
+msgstr "冰封基地的第一階心臟巨塔，燃燒木材或煤炭直接向 360° 空氣灌注強效暖流（穿透普通樓板，隔熱磚阻隔）並投射大範圍明亮光圈。"
+
+msgctxt "STRINGS.BUILDINGS.PREFABS.FROSTHEARTH_THERMALCORET1.EFFECT"
+msgid "Burns Wood or Coal with <link=\"OXYGEN\">Oxygen</link> (piped O2 priority, ambient fallback) to directly heat air at 140 kDTU/s across a 10-tile 360° zone (up to 28°C, penetrates normal floors, stops at Insulated Tiles) and cast 9-tile light. Requires manual relight if extinguished."
+msgstr "燃燒木材或煤炭並消耗<link=\"OXYGEN\">氧氣</link>（氣管優先／環境補吸），以 140 kDTU/s 直接加熱半徑 10 格 360° 空氣（最高 28°C，穿透普通樓板、隔熱磚鎖溫）並投射半徑 9 格光圈。支援自動化開關，熄火後須手動重新點火。"
+
+msgctxt "STRINGS.BUILDINGS.PREFABS.FROSTHEARTH_THERMALCORET2.NAME"
+msgid "<link=\"FROSTHEARTH_THERMALCORET2\">Gas Thermal Core (T2)</link>"
+msgstr "<link=\"FROSTHEARTH_THERMALCORET2\">燃氣能量塔（T2）</link>"
+
+msgctxt "STRINGS.BUILDINGS.PREFABS.FROSTHEARTH_THERMALCORET2.DESC"
+msgid "A refined piped-gas colony heart capable of burning Natural Gas or clean Hydrogen for expansive direct-air warmth and light."
+msgstr "中後期升級版管線燃氣能量塔，可接天然氣或乾淨氫氣管線，以 260 kDTU/s 支撐多層大型基地的 360° 暖區與照明防線。"
+
+msgctxt "STRINGS.BUILDINGS.PREFABS.FROSTHEARTH_THERMALCORET2.EFFECT"
+msgid "Burns piped Natural Gas (CO2+Water) or Hydrogen (clean Steam) with <link=\"OXYGEN\">Oxygen</link> to directly heat air at 260 kDTU/s across a 14-tile 360° zone (up to 30°C, penetrates normal floors, stops at Insulated Tiles) and cast 12-tile light. Requires manual relight if extinguished."
+msgstr "接入天然氣（排 CO2＋水）或氫氣（改排潔淨蒸氣）並消耗<link=\"OXYGEN\">氧氣</link>，以 260 kDTU/s 直接加熱半徑 14 格 360° 空氣（最高 30°C，穿透普通樓板、隔熱磚鎖溫）並提供半徑 12 格超大光圈。熄火後須手動重燃。"
+
+msgctxt "STRINGS.BUILDINGS.PREFABS.FROSTHEARTH_THERMALCORET3.NAME"
+msgid "<link=\"FROSTHEARTH_THERMALCORET3\">Liquid-Fuel Thermal Core (T3)</link>"
+msgstr "<link=\"FROSTHEARTH_THERMALCORET3\">液體燃料能量塔（T3）</link>"
+
+msgctxt "STRINGS.BUILDINGS.PREFABS.FROSTHEARTH_THERMALCORET3.DESC"
+msgid "A heavy-duty industrial colony core powered by piped Petroleum or Ethanol, built to keep sprawling multi-floor bases warm through brutal Polar Whiteouts."
+msgstr "重工業級液體燃料能量塔，接入石油或乙醇管線，專為在 2.2 倍極地寒潮中穩住整座大型多層基地而打造。"
+
+msgctxt "STRINGS.BUILDINGS.PREFABS.FROSTHEARTH_THERMALCORET3.EFFECT"
+msgid "Burns piped <link=\"PETROLEUM\">Petroleum</link> or <link=\"ETHANOL\">Ethanol</link> with <link=\"OXYGEN\">Oxygen</link> (100% mass conserved) to directly heat air at 450 kDTU/s across an 18-tile 360° zone (up to 32°C, penetrates normal floors, stops at Insulated Tiles) and cast 16-tile light (2600 Lux). Requires manual relight if extinguished."
+msgstr "接入液管<link=\"PETROLEUM\">石油</link>或<link=\"ETHANOL\">乙醇</link>並消耗<link=\"OXYGEN\">氧氣</link>（100% 質量守恆排 CO2＋溫水），以 450 kDTU/s 直接加熱半徑 18 格 360° 空氣（上限 32°C，穿透普通樓板、隔熱磚鎖溫）並投射半徑 16 格明亮光圈（2600 Lux）。熄火後須手動重燃。"
+
+msgctxt "STRINGS.BUILDINGS.PREFABS.FROSTHEARTH_THERMALCORET4.NAME"
+msgid "<link=\"FROSTHEARTH_THERMALCORET4\">Aurora Superconducting Core (T4)</link>"
+msgstr "<link=\"FROSTHEARTH_THERMALCORET4\">極光超導能量塔（T4）</link>"
+
+msgctxt "STRINGS.BUILDINGS.PREFABS.FROSTHEARTH_THERMALCORET4.DESC"
+msgid "The ultimate Frost Hearth monument — switchable between zero-emission Pure Arc Electric heating (1200 W) and ultra-clean Hydrogen-Oxygen Superburn."
+msgstr "終極基地心臟奇觀，可自由切換「1200 W 純電超導電弧（零耗氧、零排氣）」或「氫氧超燃推進（僅耗 120 W 控電、潔淨蒸氣）」雙模式。"
+
+msgctxt "STRINGS.BUILDINGS.PREFABS.FROSTHEARTH_THERMALCORET4.EFFECT"
+msgid "Directly heats air at 750 kDTU/s across a massive 24-tile 360° zone (up to 34°C, penetrates normal floors, stops at Insulated Tiles) and casts a 22-tile aurora light (3500 Lux).\n\nSwitchable between 1200 W Pure Electric (0 O2, 0 exhaust) or 120 W + Hydrogen/O2 Superburn (100% mass-conserved clean Steam)."
+msgstr "以 750 kDTU/s 超強火力直接加熱半徑 24 格 360° 空氣（上限 34°C，穿透普通樓板、隔熱磚鎖溫）並綻放半徑 22 格極光照明（3500 Lux）。\n\n側邊欄可切換「1200 W 純電電弧（不耗氧不排氣，通電即啟）」或「120 W＋氫氧超燃（100% 質量守恆產 105°C 潔淨蒸氣）」。"
+
+msgctxt "STRINGS.BUILDINGS.PREFABS.FROSTHEARTH_HYDRONICRADIATOR.NAME"
+msgid "<link=\"FROSTHEARTH_HYDRONICRADIATOR\">Hydronic Radiator</link>"
+msgstr "<link=\"FROSTHEARTH_HYDRONICRADIATOR\">水暖散熱柱</link>"
+
+msgctxt "STRINGS.BUILDINGS.PREFABS.FROSTHEARTH_HYDRONICRADIATOR.DESC"
+msgid "A hardcore liquid-fed radiator column with no built-in thermostat. Distributes boiler or scavenged waste heat across rooms."
+msgstr "無內建控溫的硬派液體散熱柱，將熱水、原油或廢熱熱泵管網的熱量無條件散發至各個房間。"
+
+msgctxt "STRINGS.BUILDINGS.PREFABS.FROSTHEARTH_HYDRONICRADIATOR.EFFECT"
+msgid "Unconditionally transfers heat from piped liquid to surrounding air (energy-conserving). Glows with anti-darkness red light (3 tiles) while >= 50°C; stagnant or cold liquid will extinguish the glow and risk freezing pipes."
+msgstr "嚴格能量守恆將液管熱量散給周圍空氣。核心溫度達 50°C 以上時透出半徑 3 格防黑紅光；一旦停流降溫，紅光熄滅且液體可能結冰爆管，請搭配管閥與溫度感測器自行控溫。"
+
+msgctxt "STRINGS.BUILDINGS.PREFABS.FROSTHEARTH_STEAMRADIATOR.NAME"
+msgid "<link=\"FROSTHEARTH_STEAMRADIATOR\">Steam Radiator</link>"
+msgstr "<link=\"FROSTHEARTH_STEAMRADIATOR\">蒸氣暖氣柱</link>"
+
+msgctxt "STRINGS.BUILDINGS.PREFABS.FROSTHEARTH_STEAMRADIATOR.DESC"
+msgid "A hardcore high-temperature gas/steam radiator column with no built-in thermostat."
+msgstr "無內建控溫的硬派高溫氣體／蒸氣散熱柱，透過熱蒸氣管網為遠端走廊供暖防黑。"
+
+msgctxt "STRINGS.BUILDINGS.PREFABS.FROSTHEARTH_STEAMRADIATOR.EFFECT"
+msgid "Unconditionally transfers heat from piped hot gas or steam to surrounding air. Glows with anti-darkness red light (4 tiles) while >= 110°C; cooling below condensation point extinguishes the glow and risks pipe bursts."
+msgstr "嚴格能量守恆將氣管熱量散給周圍空氣。核心溫度達 110°C 以上時透出半徑 4 格防黑紅光；若蒸氣停流冷卻低於冷凝點將熄光並導致冷凝爆管。"
+
+msgctxt "STRINGS.BUILDINGS.PREFABS.FROSTHEARTH_THERMALSCAVENGER.NAME"
+msgid "<link=\"FROSTHEARTH_THERMALSCAVENGER\">Industrial Thermal Scavenger</link>"
+msgstr "<link=\"FROSTHEARTH_THERMALSCAVENGER\">工業廢熱熱泵</link>"
+
+msgctxt "STRINGS.BUILDINGS.PREFABS.FROSTHEARTH_THERMALSCAVENGER.DESC"
+msgid "A backwall heat-pump exchanger designed to be mounted directly behind generators, transformers, and batteries."
+msgstr "安裝於背景層的 2×2 廢熱熱泵，可直接蓋在發電機、變壓器與電池組背後榨取工業廢熱。"
+
+msgctxt "STRINGS.BUILDINGS.PREFABS.FROSTHEARTH_THERMALSCAVENGER.EFFECT"
+msgid "Uses 120 W to strictly transfer waste heat (up to 40 kDTU/s) from overlapping buildings and ambient gas into piped liquid.\n\nCools its surroundings down to -60°C (capable of liquefying/freezing CO2 into Dry Ice) and has no anti-boiling protection on its liquid pipe."
+msgstr "消耗 120 瓦電力，嚴格能量守恆抽取重疊機器與周圍氣體高達 40 kDTU/s 的廢熱並濃縮灌入液管。\n\n吸熱端下限達 -60°C（未隔熱足以令 CO2 液化結乾冰），且液管端無防沸保護，過熱爆管須自行承擔。"
+
+msgctxt "STRINGS.BUILDINGS.PREFABS.FROSTHEARTH_COMMUNALHEARTH.NAME"
+msgid "<link=\"FROSTHEARTH_COMMUNALHEARTH\">Communal Hearth & Stone Pool</link>"
+msgstr "<link=\"FROSTHEARTH_COMMUNALHEARTH\">休憩火塘（含暖石池）</link>"
+
+msgctxt "STRINGS.BUILDINGS.PREFABS.FROSTHEARTH_COMMUNALHEARTH.DESC"
+msgid "A cozy gathering hearth that boosts Duplicant morale and bakes a shared pool of portable Thermal Stones."
+msgstr "溫暖的基地休憩火塘，讓複製人烤火獲得士氣與抗寒增益，並同時烘烤一池共用的隨身熱能石。"
+
+msgctxt "STRINGS.BUILDINGS.PREFABS.FROSTHEARTH_COMMUNALHEARTH.EFFECT"
+msgid "Burns Wood or Coal with ambient <link=\"OXYGEN\">Oxygen</link>, casting 5-tile campfire light and granting nearby Duplicants 'Toasty Core' (+2 Morale, Frostbite resistance).\n\nBakes up to 6 shared Thermal Stones (50 kg raw rock each) to 65°C for nearby Thermal Stone Checkpoints."
+msgstr "燃燒少量木材或煤炭並消耗環境<link=\"OXYGEN\">氧氣</link>，發出 5 格營火光圈並賦予附近複製人「芯暖」（+2 士氣、抗凍傷）。\n\n投入原石可維持最多 6 顆共用熱能石並烤熱至 65°C，供鄰近暖石檢查點領取。"
+
+msgctxt "STRINGS.BUILDINGS.PREFABS.FROSTHEARTH_THERMALSTONECHECKPOINT.NAME"
+msgid "<link=\"FROSTHEARTH_THERMALSTONECHECKPOINT\">Thermal Stone Checkpoint</link>"
+msgstr "<link=\"FROSTHEARTH_THERMALSTONECHECKPOINT\">暖石檢查點</link>"
+
+msgctxt "STRINGS.BUILDINGS.PREFABS.FROSTHEARTH_THERMALSTONECHECKPOINT.DESC"
+msgid "A non-blocking checkpoint that pairs with nearby Communal Hearths (and sits cleanly beside Headlamp Checkpoints)."
+msgstr "類似氣壓服檢查點的暖石領取／歸還站，可與頭燈檢查點並排，且無石時不阻擋通行。"
+
+msgctxt "STRINGS.BUILDINGS.PREFABS.FROSTHEARTH_THERMALSTONECHECKPOINT.EFFECT"
+msgid "Duplicants passing outward automatically pocket a hot Thermal Stone (>= 45°C) from a nearby Communal Hearth Pool without occupying Helmet, Coat, or Suit slots.\n\nReturning Duplicants drop their stone back into the Pool to reheat. Never blocks pathing when empty."
+msgstr "複製人往外方向經過時，自動從鄰近休憩火塘的共用暖石池領取一顆 ≥ 45°C 熱能石放入口袋（不佔頭燈帽、禦寒大衣或氣壓服裝備格）；返家經過時自動歸還重烤。池空時照常放行不卡動線。"
+
+msgctxt "STRINGS.BUILDINGS.PREFABS.FROSTHEARTH_SEARCHLIGHTT1.NAME"
+msgid "<link=\"FROSTHEARTH_SEARCHLIGHTT1\">Searchlight Mk.I (10 Tiles)</link>"
+msgstr "<link=\"FROSTHEARTH_SEARCHLIGHTT1\">基礎探照燈（10 格）</link>"
+
+msgctxt "STRINGS.BUILDINGS.PREFABS.FROSTHEARTH_SEARCHLIGHTT1.DESC"
+msgid "A directional electric spotlight that mounts on floors, walls, or ceilings and projects a focused 4×10 rectangular beam."
+msgstr "可安裝於地面、牆面或天花板的定向電動探照燈，向單一方向投射寬 4 格、長 10 格的集中光束。"
+
+msgctxt "STRINGS.BUILDINGS.PREFABS.FROSTHEARTH_SEARCHLIGHTT1.EFFECT"
+msgid "Consumes 20 W to cast a 4-tile-wide, 10-tile-long directional beam (1800 Lux). Press O while placing or use the side screen to aim Up, Down, Left, or Right. Supports automation control."
+msgstr "消耗 20 瓦電力，投射寬 4 格、長 10 格的定向防黑光束（1800 Lux）。建造時按 O 鍵或從側邊欄可自由調整上／下／左／右照射方向，支援自動化開關。"
+
+msgctxt "STRINGS.BUILDINGS.PREFABS.FROSTHEARTH_SEARCHLIGHTT2.NAME"
+msgid "<link=\"FROSTHEARTH_SEARCHLIGHTT2\">Searchlight Mk.II (20 Tiles)</link>"
+msgstr "<link=\"FROSTHEARTH_SEARCHLIGHTT2\">強光探照燈（20 格）</link>"
+
+msgctxt "STRINGS.BUILDINGS.PREFABS.FROSTHEARTH_SEARCHLIGHTT2.DESC"
+msgid "An upgraded high-output directional searchlight projecting a crisp 4×20 beam down tunnels and shafts."
+msgstr "強化型定向探照燈，可安裝於地面、牆面或天花板，以寬 4 格、長 20 格強光貫穿礦道與豎井。"
+
+msgctxt "STRINGS.BUILDINGS.PREFABS.FROSTHEARTH_SEARCHLIGHTT2.EFFECT"
+msgid "Consumes 45 W to cast a 4-tile-wide, 20-tile-long directional beam (2800 Lux). Mounts on floors, walls, or ceilings; aim in any cardinal direction."
+msgstr "消耗 45 瓦電力，投射寬 4 格、長 20 格的定向光束（2800 Lux）。可裝於地上／牆上／天花板並自由切換四向照射。"
+
+msgctxt "STRINGS.BUILDINGS.PREFABS.FROSTHEARTH_SEARCHLIGHTT3.NAME"
+msgid "<link=\"FROSTHEARTH_SEARCHLIGHTT3\">Long-Range Searchlight Mk.III (30 Tiles)</link>"
+msgstr "<link=\"FROSTHEARTH_SEARCHLIGHTT3\">遠距探照燈（30 格）</link>"
+
+msgctxt "STRINGS.BUILDINGS.PREFABS.FROSTHEARTH_SEARCHLIGHTT3.DESC"
+msgid "A long-range industrial searchlight engineered to pierce deep frozen corridors up to 30 tiles away."
+msgstr "工業級遠距探照燈，低衰減聚焦光束可一次照亮長達 30 格的極寒黑暗長廊。"
+
+msgctxt "STRINGS.BUILDINGS.PREFABS.FROSTHEARTH_SEARCHLIGHTT3.EFFECT"
+msgid "Consumes 80 W to cast a 4-tile-wide, 30-tile-long directional beam (4000 Lux) with low falloff. Mounts on floors, walls, or ceilings."
+msgstr "消耗 80 瓦電力，投射寬 4 格、長 30 格的低衰減高亮度定向光束（4000 Lux）。可裝於地上／牆上／天花板並支援自動化。"
+
+msgctxt "STRINGS.BUILDINGS.PREFABS.FROSTHEARTH_SEARCHLIGHTT4.NAME"
+msgid "<link=\"FROSTHEARTH_SEARCHLIGHTT4\">Aurora Searchlight Mk.IV (40 Tiles)</link>"
+msgstr "<link=\"FROSTHEARTH_SEARCHLIGHTT4\">極光探照燈（40 格）</link>"
+
+msgctxt "STRINGS.BUILDINGS.PREFABS.FROSTHEARTH_SEARCHLIGHTT4.DESC"
+msgid "A precision optical-glass megabeam searchlight capable of illuminating an entire 4×40 sector in pitch-black darkness."
+msgstr "採用光學玻璃透鏡的頂級探照燈，單座即可在永夜中劃出寬 4 格、長 40 格的耀眼安全通道。"
+
+msgctxt "STRINGS.BUILDINGS.PREFABS.FROSTHEARTH_SEARCHLIGHTT4.EFFECT"
+msgid "Consumes 120 W to cast an intense 4-tile-wide, 40-tile-long directional beam (6000 Lux) with minimal falloff. Mounts on floors, walls, or ceilings."
+msgstr "消耗 120 瓦電力，投射寬 4 格、長 40 格的極低衰減超高亮度定向光束（6000 Lux）。可裝於地上／牆上／天花板並支援自動化。"
+
+msgctxt "STRINGS.BUILDINGS.PREFABS.FROSTHEARTH_AUTOCOMPOSTER.NAME"
+msgid "<link=\"FROSTHEARTH_AUTOCOMPOSTER\">Automated Composter</link>"
+msgstr "<link=\"FROSTHEARTH_AUTOCOMPOSTER\">自動堆肥機</link>"
+
+msgctxt "STRINGS.BUILDINGS.PREFABS.FROSTHEARTH_AUTOCOMPOSTER.DESC"
+msgid "A motorized tumbling drum that continuously aerates and sterilizes compostables into clean Dirt without Duplicant flipping."
+msgstr "電動滾筒式自動堆肥機，免複製人手動翻堆，全自動有氧發酵並高溫殺菌產出乾淨泥土。"
+
+msgctxt "STRINGS.BUILDINGS.PREFABS.FROSTHEARTH_AUTOCOMPOSTER.EFFECT"
+msgid "Consumes 60 W and 12 g/s <link=\"OXYGEN\">Oxygen</link> (piped O2 priority, ambient O2 fallback) to convert Polluted Dirt and Rot Piles at 200 g/s into sterilized <link=\"DIRT\">Dirt</link> (50°C), emitting 12 g/s CO2 (100% mass conserved).\n\nSupports Conveyor Rail input/output (drops Dirt on floor when rail is unconnected) and automation control."
+msgstr "消耗 60 瓦電力與 12 克/秒<link=\"OXYGEN\">氧氣</link>（管線氧氣優先，斷氣自動改吸環境氧氣），嚴格 100% 質量守恆以 200 克/秒將汙泥土與腐敗物轉化為無菌<link=\"DIRT\">泥土</link>（50°C）並排放等重 12 克/秒 CO2。\n\n支援運輸軌進／出料（未接出料軌會自動落袋）與自動化開關；缺氧時自動暫停發酵。"
+
+msgctxt "STRINGS.BUILDINGS.PREFABS.FROSTHEARTH_SLIMECULTIVATOR.NAME"
+msgid "<link=\"FROSTHEARTH_SLIMECULTIVATOR\">Sterile Slime Cultivator</link>"
+msgstr "<link=\"FROSTHEARTH_SLIMECULTIVATOR\">無菌軟泥培養器</link>"
+
+msgctxt "STRINGS.BUILDINGS.PREFABS.FROSTHEARTH_SLIMECULTIVATOR.DESC"
+msgid "A temperature-controlled aerobic bioreactor that cultivates sterile Slime from Dirt and Polluted Water with strict 100% mass conservation."
+msgstr "恆溫有氧生物培養槽，以泥土與汙水嚴格質量守恆培養出乾淨無病菌的軟泥。"
+
+msgctxt "STRINGS.BUILDINGS.PREFABS.FROSTHEARTH_SLIMECULTIVATOR.EFFECT"
+msgid "Consumes 120 W, 150 g/s <link=\"DIRT\">Dirt</link>, 150 g/s piped <link=\"DIRTYWATER\">Polluted Water</link>, and 15 g/s <link=\"OXYGEN\">Oxygen</link> (piped O2 priority, ambient O2 fallback) to output 300 g/s germ-free <link=\"SLIMEMOLD\">Slime</link> (32°C) and 15 g/s CO2 (100% mass conserved).\n\nSupports Conveyor Rail output (auto-drops when unconnected) and automation control."
+msgstr "消耗 120 瓦電力、150 克/秒<link=\"DIRT\">泥土</link>、150 克/秒液管<link=\"DIRTYWATER\">汙水</link>與 15 克/秒<link=\"OXYGEN\">氧氣</link>（管線氧氣優先，斷氣改吸環境氧氣），嚴格 100% 質量守恆產出 300 克/秒無菌<link=\"SLIMEMOLD\">軟泥</link>（32°C）與 15 克/秒 CO2。\n\n支援運輸軌出料（未接軌滿 20 公斤自動落袋）與自動化開關；缺氧自動暫停培養。"
+
+#. === STATUS ITEMS ===
+
+msgctxt "STRINGS.BUILDING.STATUSITEMS.FROSTHEARTH_NEEDSRELIGHT.NAME"
+msgid "Flame Extinguished — Needs Relight"
+msgstr "火焰已熄滅：需要重新點火"
+
+msgctxt "STRINGS.BUILDING.STATUSITEMS.FROSTHEARTH_NEEDSRELIGHT.TOOLTIP"
+msgid "This flame went out due to oxygen starvation or fuel exhaustion. A Duplicant must manually relight it once fuel and Oxygen are available."
+msgstr "火焰因缺氧或斷料而熄滅。待燃料與氧氣恢復後，必須由複製人手動前來重新點火。"
+
+msgctxt "STRINGS.BUILDING.STATUSITEMS.FROSTHEARTH_LOWOXYGEN.NAME"
+msgid "Insufficient Oxygen for Combustion"
+msgstr "周圍氧氣不足"
+
+msgctxt "STRINGS.BUILDING.STATUSITEMS.FROSTHEARTH_LOWOXYGEN.TOOLTIP"
+msgid "Surrounding Oxygen pressure is too low to sustain open-flame combustion. Ventilate this area or the flame will suffocate."
+msgstr "周圍氧氣氣壓過低，無法維持明火燃燒。請加強通風，否則火焰將會窒息熄滅。"
+
+msgctxt "STRINGS.BUILDING.STATUSITEMS.FROSTHEARTH_BURNING.NAME"
+msgid "Burning {FUEL}"
+msgstr "燃燒中：{FUEL}"
+
+msgctxt "STRINGS.BUILDING.STATUSITEMS.FROSTHEARTH_BURNING.TOOLTIP"
+msgid "Actively burning {FUEL}, consuming {O2} g/s Oxygen and emitting {CO2} g/s exhaust."
+msgstr "正在燃燒 {FUEL}，每秒消耗 {O2} 克氧氣並排放 {CO2} 克廢氣。"
+
+msgctxt "STRINGS.BUILDING.STATUSITEMS.FROSTHEARTH_MELTING.NAME"
+msgid "Melting Ice ({RATE} kg/s)"
+msgstr "融冰中（{RATE} 公斤/秒）"
+
+msgctxt "STRINGS.BUILDING.STATUSITEMS.FROSTHEARTH_MELTING.TOOLTIP"
+msgid "Actively melting stored solid ice into piped liquid output."
+msgstr "正在將儲存的固體冰塊融化並輸出至液體管道。"
+
+msgctxt "STRINGS.BUILDING.STATUSITEMS.FROSTHEARTH_RADIATORGLOW.NAME"
+msgid "Radiating Warmth & Red Glow ({TEMP}°C)"
+msgstr "高溫散熱＋防黑紅光中（{TEMP}°C）"
+
+msgctxt "STRINGS.BUILDING.STATUSITEMS.FROSTHEARTH_RADIATORGLOW.TOOLTIP"
+msgid "Radiator core is hot enough ({TEMP}°C) to emit anti-darkness red light."
+msgstr "散熱柱核心溫度（{TEMP}°C）已達門檻，正透出微弱紅光防止黑暗扣血。"
+
+msgctxt "STRINGS.BUILDING.STATUSITEMS.FROSTHEARTH_SCAVENGERPUMPING.NAME"
+msgid "Scavenging Waste Heat ({RATE} kDTU/s)"
+msgstr "抽取工業廢熱中（{RATE} kDTU/s）"
+
+msgctxt "STRINGS.BUILDING.STATUSITEMS.FROSTHEARTH_SCAVENGERPUMPING.TOOLTIP"
+msgid "Actively extracting {RATE} kDTU/s from overlapping machinery and surrounding air into piped liquid."
+msgstr "正將重疊機械與周圍空氣中 {RATE} kDTU/s 的廢熱抽入液體管道。"
+
+msgctxt "STRINGS.BUILDING.STATUSITEMS.FROSTHEARTH_HEARTHSTONEPOOL.NAME"
+msgid "Thermal Stone Pool: {READY}/{TOTAL} Ready ({TEMP}°C)"
+msgstr "暖石烘烤池：{READY}/{TOTAL} 顆已烤熱（最高 {TEMP}°C）"
+
+msgctxt "STRINGS.BUILDING.STATUSITEMS.FROSTHEARTH_HEARTHSTONEPOOL.TOOLTIP"
+msgid "{READY} hot stones (>= 45°C) ready out of {TOTAL} stones in this Hearth Pool. Hottest stone: {TEMP}°C."
+msgstr "此火塘暖石池共有 {TOTAL} 顆石頭，其中 {READY} 顆已烤熱達 45°C 以上可供領取（最高溫 {TEMP}°C）。"
+
+msgctxt "STRINGS.BUILDING.STATUSITEMS.FROSTHEARTH_CHECKPOINTLINKEDPOOL.NAME"
+msgid "Linked Stone Pool: {READY}/{TOTAL} Ready"
+msgstr "已連結暖石池：{READY}/{TOTAL} 顆可領取"
+
+msgctxt "STRINGS.BUILDING.STATUSITEMS.FROSTHEARTH_CHECKPOINTLINKEDPOOL.TOOLTIP"
+msgid "Connected to nearby Communal Hearth Pool(s) with {READY} hot Thermal Stones ready out of {TOTAL}."
+msgstr "已連線至鄰近休憩火塘暖石池，目前有 {READY}/{TOTAL} 顆熱能石可供出勤複製人領取。"
+
+msgctxt "STRINGS.BUILDING.STATUSITEMS.FROSTHEARTH_CHECKPOINTNOHEARTH.NAME"
+msgid "No Communal Hearth Nearby"
+msgstr "附近沒有休憩火塘"
+
+msgctxt "STRINGS.BUILDING.STATUSITEMS.FROSTHEARTH_CHECKPOINTNOHEARTH.TOOLTIP"
+msgid "Place a Communal Hearth within 8 tiles on the same floor to supply hot Thermal Stones to this checkpoint."
+msgstr "請在同層 8 格內建造一座「休憩火塘（含暖石池）」以供應此檢查點熱能石。"
+
+msgctxt "STRINGS.BUILDING.STATUSITEMS.FROSTHEARTH_COMPOSTING.NAME"
+msgid "Aerobic Composting ({RATE} g/s)"
+msgstr "有氧自動堆肥中（{RATE} 克/秒）"
+
+msgctxt "STRINGS.BUILDING.STATUSITEMS.FROSTHEARTH_COMPOSTING.TOOLTIP"
+msgid "Continuously tumbling and sterilizing compostables into clean Dirt at {RATE} g/s using Oxygen."
+msgstr "正在消耗氧氣持續翻動並高溫殺菌堆肥，以每秒 {RATE} 克產出乾淨泥土。"
+
+msgctxt "STRINGS.BUILDING.STATUSITEMS.FROSTHEARTH_CULTIVATINGSLIME.NAME"
+msgid "Cultivating Sterile Slime ({RATE} g/s)"
+msgstr "無菌軟泥培養中（{RATE} 克/秒）"
+
+msgctxt "STRINGS.BUILDING.STATUSITEMS.FROSTHEARTH_CULTIVATINGSLIME.TOOLTIP"
+msgid "Aerobically cultivating germ-free Slime at {RATE} g/s with strict 100% mass conservation."
+msgstr "正在以嚴格 100% 質量守恆進行有氧培養，每秒產出 {RATE} 克無病菌軟泥。"
+
+msgctxt "STRINGS.BUILDING.STATUSITEMS.FROSTHEARTH_ROOMINSULATION.NAME"
+msgid "Room Insulation: {PCT}%"
+msgstr "房間保溫率：{PCT}%"
+
+msgctxt "STRINGS.BUILDING.STATUSITEMS.FROSTHEARTH_ROOMINSULATION.TOOLTIP"
+msgid "Insulated Tiles and Backwalls around this room currently block {PCT}% of planetary deep-space heat loss."
+msgstr "此房間周圍的隔熱磚與背景牆目前已擋掉 {PCT}% 的星球深空熱量流失。"
+
+msgctxt "STRINGS.BUILDING.STATUSITEMS.FROSTHEARTH_WHITEOUTFORECAST.NAME"
+msgid "Next Polar Whiteout: {CYCLES} Cycle(s)"
+msgstr "極地寒潮倒數：{CYCLES} 週期"
+
+msgctxt "STRINGS.BUILDING.STATUSITEMS.FROSTHEARTH_WHITEOUTFORECAST.TOOLTIP"
+msgid "A Polar Whiteout storm will hit in {CYCLES} cycle(s), multiplying planetary heat loss by 2.2x. Stockpile fuel and Oxygen!"
+msgstr "距離下一次極地寒潮還有 {CYCLES} 週期！屆時星球熱流失將暴增為 2.2 倍，請提前囤積燃料與氧氣。"
+
+msgctxt "STRINGS.BUILDING.STATUSITEMS.FROSTHEARTH_WHITEOUTONGOING.NAME"
+msgid "Polar Whiteout Ongoing ({CYCLES} Cycle(s) Left)"
+msgstr "極地寒潮進行中（剩餘 {CYCLES} 週期）"
+
+msgctxt "STRINGS.BUILDING.STATUSITEMS.FROSTHEARTH_WHITEOUTONGOING.TOOLTIP"
+msgid "Severe Polar Whiteout active! Planetary heat loss is 2.2x and carried Thermal Stones cool 1.8x faster for {CYCLES} more cycle(s)."
+msgstr "極地寒潮正在肆虐！接下來 {CYCLES} 週期內，星球熱流失 ×2.2、隨身熱能石冷卻 ×1.8。"
+
+#. === EFFECTS ===
+
+msgctxt "FROSTHEARTH.EFFECTS.TOASTY_CORE_NAME"
+msgid "Toasty Core"
+msgstr "芯暖"
+
+msgctxt "FROSTHEARTH.EFFECTS.TOASTY_CORE_DESC"
+msgid "Warmed by a Communal Hearth. Boosts morale and resists biting cold."
+msgstr "在休憩火塘旁烤火暖身，提升士氣並大幅增強抗寒能力。"
+
+msgctxt "FROSTHEARTH.EFFECTS.THERMAL_STONE_WARM_NAME"
+msgid "Pocket Thermal Stone (Warm)"
+msgstr "隨身熱能石（溫暖）"
+
+msgctxt "FROSTHEARTH.EFFECTS.THERMAL_STONE_WARM_DESC"
+msgid "Carrying a hot Thermal Stone in their pocket, shielding this Duplicant from Frostbite without occupying equipment slots."
+msgstr "口袋內攜帶著烤熱的熱能石，持續保暖並抵禦凍傷（不佔用頭盔／大衣／氣壓服裝備格）。"
+
+msgctxt "FROSTHEARTH.EFFECTS.THERMAL_STONE_COLD_NAME"
+msgid "Pocket Thermal Stone (Cooled)"
+msgstr "隨身熱能石（已冷卻）"
+
+msgctxt "FROSTHEARTH.EFFECTS.THERMAL_STONE_COLD_DESC"
+msgid "This pocket Thermal Stone has cooled down. Pass back through a Thermal Stone Checkpoint to return it to a Communal Hearth."
+msgstr "口袋裡的熱能石已經冷卻失去保暖效果，經過暖石檢查點返家時將自動放回火塘重新烤熱。"
+
+#. === UI TEXT ===
+
+msgctxt "FROSTHEARTH.UI_TEXT.FUEL_WOOD"
+msgid "Wood (Balanced)"
+msgstr "木材（均衡標準）"
+
+msgctxt "FROSTHEARTH.UI_TEXT.FUEL_WOOD_TOOLTIP"
+msgid "100% mass conserved: 20 g/s Wood + 15 g/s O2 -> 21 g/s CO2 + 14 g/s Ash (Polluted Dirt), 45 kDTU/s direct air heat, 4-tile light."
+msgstr "100% 質量守恆：木材 20 + 氧氣 15 → CO2 21 + 爐灰(汙泥土) 14 g/s，直接氣體供暖 45 kDTU/s，光圈 4 格。"
+
+msgctxt "FROSTHEARTH.UI_TEXT.FUEL_COAL"
+msgid "Coal (High Heat / Heavy CO2)"
+msgstr "煤炭（高熱／重 CO2）"
+
+msgctxt "FROSTHEARTH.UI_TEXT.FUEL_COAL_TOOLTIP"
+msgid "100% mass conserved: 10 g/s Coal + 25 g/s O2 -> 31.5 g/s CO2 + 3.5 g/s Ash, 60 kDTU/s direct air heat, 4-tile light."
+msgstr "100% 質量守恆：煤炭 10 + 氧氣 25 → CO2 31.5 + 爐灰 3.5 g/s，直接氣體供暖 60 kDTU/s，光圈 4 格。"
+
+msgctxt "FROSTHEARTH.UI_TEXT.FUEL_TALLOW"
+msgid "Tallow (Low Smoke / Bright Light)"
+msgstr "動物油脂（微煙／高亮度）"
+
+msgctxt "FROSTHEARTH.UI_TEXT.FUEL_TALLOW_TOOLTIP"
+msgid "100% mass conserved: 8 g/s Tallow + 12 g/s O2 -> 12 g/s CO2 + 8 g/s Water, 40 kDTU/s direct air heat, 5-tile light."
+msgstr "100% 質量守恆：油脂 8 + 氧氣 12 → CO2 12 + 溫水 8 g/s，直接氣體供暖 40 kDTU/s，光圈 5 格。"
+
+msgctxt "FROSTHEARTH.UI_TEXT.MELTER_FUEL_WOOD"
+msgid "Wood (30 g/s)"
+msgstr "木材（30 克/秒）"
+
+msgctxt "FROSTHEARTH.UI_TEXT.MELTER_FUEL_WOOD_TOOLTIP"
+msgid "100% mass conserved: 30 g/s Wood + 20 g/s O2 -> 30 g/s CO2 + 20 g/s Ash."
+msgstr "100% 質量守恆：木材 30 + 氧氣 20 → CO2 30 + 爐灰 20 g/s。"
+
+msgctxt "FROSTHEARTH.UI_TEXT.MELTER_FUEL_COAL"
+msgid "Coal (15 g/s)"
+msgstr "煤炭（15 克/秒）"
+
+msgctxt "FROSTHEARTH.UI_TEXT.MELTER_FUEL_COAL_TOOLTIP"
+msgid "100% mass conserved: 15 g/s Coal + 25 g/s O2 -> 36 g/s CO2 + 4 g/s Ash."
+msgstr "100% 質量守恆：煤炭 15 + 氧氣 25 → CO2 36 + 爐灰 4 g/s。"
+
+msgctxt "FROSTHEARTH.UI_TEXT.MELTER1_FUEL_WOOD"
+msgid "Wood (50 g/s)"
+msgstr "木材（50 克/秒）"
+
+msgctxt "FROSTHEARTH.UI_TEXT.MELTER1_FUEL_WOOD_TOOLTIP"
+msgid "100% mass conserved: 50 g/s Wood + 35 g/s O2 -> 51 g/s CO2 + 34 g/s Ash."
+msgstr "100% 質量守恆：木材 50 + 氧氣 35 → CO2 51 + 爐灰 34 g/s。"
+
+msgctxt "FROSTHEARTH.UI_TEXT.MELTER1_FUEL_COAL"
+msgid "Coal (25 g/s)"
+msgstr "煤炭（25 克/秒）"
+
+msgctxt "FROSTHEARTH.UI_TEXT.MELTER1_FUEL_COAL_TOOLTIP"
+msgid "100% mass conserved: 25 g/s Coal + 40 g/s O2 -> 58.5 g/s CO2 + 6.5 g/s Ash."
+msgstr "100% 質量守恆：煤炭 25 + 氧氣 40 → CO2 58.5 + 爐灰 6.5 g/s。"
+
+msgctxt "FROSTHEARTH.UI_TEXT.MELTER1_FUEL_TALLOW"
+msgid "Tallow (15 g/s)"
+msgstr "動物油脂（15 克/秒）"
+
+msgctxt "FROSTHEARTH.UI_TEXT.MELTER1_FUEL_TALLOW_TOOLTIP"
+msgid "100% mass conserved: 15 g/s Tallow + 20 g/s O2 -> 21 g/s CO2 + 14 g/s Water."
+msgstr "100% 質量守恆：油脂 15 + 氧氣 20 → CO2 21 + 溫水 14 g/s。"
+
+msgctxt "FROSTHEARTH.UI_TEXT.MELTER4_TEMP_SLIDER_TITLE"
+msgid "Target Output Temperature"
+msgstr "目標出水溫度"
+
+msgctxt "FROSTHEARTH.UI_TEXT.MELTER4_TEMP_SLIDER_TOOLTIP"
+msgid "Melted liquid will exit at {0}°C (clamped safely above freezing)."
+msgstr "融化後的液體將以 {0}°C 輸出至液管（自動保持在冰點以上）。"
+
+msgctxt "FROSTHEARTH.UI_TEXT.CORE1_FUEL_WOOD"
+msgid "Wood (60 g/s)"
+msgstr "木材（60 克/秒）"
+
+msgctxt "FROSTHEARTH.UI_TEXT.CORE1_FUEL_WOOD_TOOLTIP"
+msgid "100% mass conserved: 60 g/s Wood + 50 g/s O2 -> 66 g/s CO2 + 44 g/s Ash."
+msgstr "100% 質量守恆：木材 60 + 氧氣 50 → CO2 66 + 爐灰 44 g/s。"
+
+msgctxt "FROSTHEARTH.UI_TEXT.CORE1_FUEL_COAL"
+msgid "Coal (30 g/s)"
+msgstr "煤炭（30 克/秒）"
+
+msgctxt "FROSTHEARTH.UI_TEXT.CORE1_FUEL_COAL_TOOLTIP"
+msgid "100% mass conserved: 30 g/s Coal + 60 g/s O2 -> 81 g/s CO2 + 9 g/s Ash."
+msgstr "100% 質量守恆：煤炭 30 + 氧氣 60 → CO2 81 + 爐灰 9 g/s。"
+
+msgctxt "FROSTHEARTH.UI_TEXT.CORE2_FUEL_METHANE"
+msgid "Natural Gas (15 g/s)"
+msgstr "天然氣（15 克/秒）"
+
+msgctxt "FROSTHEARTH.UI_TEXT.CORE2_FUEL_METHANE_TOOLTIP"
+msgid "Stoichiometric 100% mass conserved: 15 g/s CH4 + 60 g/s O2 -> 41.25 g/s CO2 + 33.75 g/s Water."
+msgstr "化學計量 100% 質量守恆：天然氣 15 + 氧氣 60 → CO2 41.25 + 溫水 33.75 g/s。"
+
+msgctxt "FROSTHEARTH.UI_TEXT.CORE2_FUEL_HYDROGEN"
+msgid "Hydrogen (8 g/s -> Steam)"
+msgstr "氫氣（8 克/秒 → 潔淨蒸氣）"
+
+msgctxt "FROSTHEARTH.UI_TEXT.CORE2_FUEL_HYDROGEN_TOOLTIP"
+msgid "Stoichiometric 100% mass conserved: 8 g/s H2 + 64 g/s O2 -> 72 g/s clean Steam at 105°C."
+msgstr "化學計量 100% 質量守恆：氫氣 8 + 氧氣 64 → 105°C 潔淨蒸氣 72 g/s。"
+
+msgctxt "FROSTHEARTH.UI_TEXT.CORE3_FUEL_PETROLEUM"
+msgid "Petroleum (40 g/s)"
+msgstr "石油（40 克/秒）"
+
+msgctxt "FROSTHEARTH.UI_TEXT.CORE3_FUEL_PETROLEUM_TOOLTIP"
+msgid "100% mass conserved: 40 g/s Petroleum + 80 g/s O2 -> 72 g/s CO2 + 48 g/s Water, 450 kDTU/s direct air heat (18-tile 360° zone)."
+msgstr "100% 質量守恆：石油 40 + 氧氣 80 → CO2 72 + 溫水 48 g/s，直接氣體供暖 450 kDTU/s（半徑 18 格 360° 熱區）。"
+
+msgctxt "FROSTHEARTH.UI_TEXT.CORE3_FUEL_ETHANOL"
+msgid "Ethanol (50 g/s)"
+msgstr "乙醇（50 克/秒）"
+
+msgctxt "FROSTHEARTH.UI_TEXT.CORE3_FUEL_ETHANOL_TOOLTIP"
+msgid "100% mass conserved: 50 g/s Ethanol + 70 g/s O2 -> 66 g/s CO2 + 54 g/s Water, 450 kDTU/s direct air heat (18-tile 360° zone)."
+msgstr "100% 質量守恆：乙醇 50 + 氧氣 70 → CO2 66 + 溫水 54 g/s，直接氣體供暖 450 kDTU/s（半徑 18 格 360° 熱區）。"
+
+msgctxt "FROSTHEARTH.UI_TEXT.CORE4_MODE_ELECTRIC"
+msgid "Pure Arc Electric (1200 W)"
+msgstr "純電超導電弧（1200 W）"
+
+msgctxt "FROSTHEARTH.UI_TEXT.CORE4_MODE_ELECTRIC_TOOLTIP"
+msgid "Consumes 1200 W power with zero Oxygen usage and zero exhaust gas. Radiates 750 kDTU/s directly to air across a 24-tile 360° zone + 22-tile aurora light."
+msgstr "消耗 1200 瓦電力，零耗氧、零廢氣、免手動點火；直接向半徑 24 格 360° 空氣輸出 750 kDTU/s＋22 格極光照明。"
+
+msgctxt "FROSTHEARTH.UI_TEXT.CORE4_MODE_HYDROGEN"
+msgid "Hydrogen Superburn (120 W + 20 g/s H2)"
+msgstr "氫氧超燃推進（120 W＋20 克/秒 氫氣）"
+
+msgctxt "FROSTHEARTH.UI_TEXT.CORE4_MODE_HYDROGEN_TOOLTIP"
+msgid "Stoichiometric 100% mass conserved: 20 g/s H2 + 160 g/s O2 -> 180 g/s clean Steam at 105°C. Uses only 120 W control power; radiates 750 kDTU/s across 24 tiles."
+msgstr "化學計量 100% 質量守恆：氫氣 20 + 氧氣 160 → 105°C 潔淨蒸氣 180 g/s。僅需 120 瓦控電即輸出 750 kDTU/s（半徑 24 格）。"
+
+msgctxt "FROSTHEARTH.UI_TEXT.THERMAL_ZONE_DESC"
+msgid "Direct Air Heating: +{0} kDTU/s (Radius {1}, Cap {2}°C)"
+msgstr "直接氣體供暖：+{0} kDTU/s（半徑 {1} 格，上限 {2}°C）"
+
+msgctxt "FROSTHEARTH.UI_TEXT.THERMAL_ZONE_TOOLTIP_CORE"
+msgid "Injects 100% of thermal output straight into surrounding gas in a 360° zone (penetrates normal interior floors/walls; stops at Insulated Tiles and natural rock). Never overshoots the temperature cap."
+msgstr "100% 熱量直接注入 360° 周圍空氣而不先烤熱本體；可穿透基地內部普通樓板與磚牆，碰到隔熱磚與未開採岩層即鎖溫，且抵達目標上限自動停灌、絕不烤熟基地。"
+
+msgctxt "FROSTHEARTH.UI_TEXT.THERMAL_ZONE_TOOLTIP_LOCAL"
+msgid "Injects 100% of thermal output straight into surrounding room gas without first overheating the building body. Automatically stops heating each tile once it reaches the temperature cap."
+msgstr "100% 熱量直接注入所在空間周圍空氣，不再先烤熱本體再慢速導熱；每格達到目標溫度上限後自動停灌。"
+
+msgctxt "FROSTHEARTH.UI_TEXT.HEARTH_FUEL_WOOD"
+msgid "Wood (15 g/s)"
+msgstr "木材（15 克/秒）"
+
+msgctxt "FROSTHEARTH.UI_TEXT.HEARTH_FUEL_WOOD_TOOLTIP"
+msgid "100% mass conserved: 15 g/s Wood + 12 g/s O2 -> 16.2 g/s CO2 + 10.8 g/s Ash."
+msgstr "100% 質量守恆：木材 15 + 氧氣 12 → CO2 16.2 + 爐灰 10.8 g/s。"
+
+msgctxt "FROSTHEARTH.UI_TEXT.HEARTH_FUEL_COAL"
+msgid "Coal (8 g/s)"
+msgstr "煤炭（8 克/秒）"
+
+msgctxt "FROSTHEARTH.UI_TEXT.HEARTH_FUEL_COAL_TOOLTIP"
+msgid "100% mass conserved: 8 g/s Coal + 14 g/s O2 -> 19.8 g/s CO2 + 2.2 g/s Ash."
+msgstr "100% 質量守恆：煤炭 8 + 氧氣 14 → CO2 19.8 + 爐灰 2.2 g/s。"
+
+msgctxt "FROSTHEARTH.UI_TEXT.ICE_FILTER_HEADER"
+msgid "Accepted Ice Types"
+msgstr "允許融化的冰種"
+
+msgctxt "FROSTHEARTH.UI_TEXT.BUTTON_RELIGHT"
+msgid "Request Relight"
+msgstr "指派重新點火"
+
+msgctxt "FROSTHEARTH.UI_TEXT.BUTTON_RELIGHT_TOOLTIP"
+msgid "Order a Duplicant to manually ignite this flame."
+msgstr "下達任務讓複製人前來手動點燃此火焰。"
+
+msgctxt "FROSTHEARTH.UI_TEXT.BUTTON_EXTINGUISH"
+msgid "Extinguish Flame"
+msgstr "手動熄滅火焰"
+
+msgctxt "FROSTHEARTH.UI_TEXT.BUTTON_EXTINGUISH_TOOLTIP"
+msgid "Manually douse the flame to conserve fuel and Oxygen."
+msgstr "手動熄滅火焰以節省燃料與氧氣。"
+
+msgctxt "FROSTHEARTH.UI_TEXT.DIR_UP"
+msgid "Aim Up (↑)"
+msgstr "向上照射（↑）"
+
+msgctxt "FROSTHEARTH.UI_TEXT.DIR_UP_TOOLTIP"
+msgid "Project the 4-tile-wide searchlight beam straight upward."
+msgstr "將寬 4 格的探照燈光束垂直向上投射。"
+
+msgctxt "FROSTHEARTH.UI_TEXT.DIR_RIGHT"
+msgid "Aim Right (→)"
+msgstr "向右照射（→）"
+
+msgctxt "FROSTHEARTH.UI_TEXT.DIR_RIGHT_TOOLTIP"
+msgid "Project the 4-tile-wide searchlight beam to the right."
+msgstr "將寬 4 格的探照燈光束水平向右投射。"
+
+msgctxt "FROSTHEARTH.UI_TEXT.DIR_DOWN"
+msgid "Aim Down (↓)"
+msgstr "向下照射（↓）"
+
+msgctxt "FROSTHEARTH.UI_TEXT.DIR_DOWN_TOOLTIP"
+msgid "Project the 4-tile-wide searchlight beam straight downward."
+msgstr "將寬 4 格的探照燈光束垂直向下投射。"
+
+msgctxt "FROSTHEARTH.UI_TEXT.DIR_LEFT"
+msgid "Aim Left (←)"
+msgstr "向左照射（←）"
+
+msgctxt "FROSTHEARTH.UI_TEXT.DIR_LEFT_TOOLTIP"
+msgid "Project the 4-tile-wide searchlight beam to the left."
+msgstr "將寬 4 格的探照燈光束水平向左投射。"
+
+msgctxt "FROSTHEARTH.UI_TEXT.WHITEOUT_ALERT_TITLE"
+msgid "Polar Whiteout Active!"
+msgstr "極地寒潮來襲！"
+
+msgctxt "FROSTHEARTH.UI_TEXT.WHITEOUT_ALERT_TOOLTIP"
+msgid "A brutal Polar Whiteout is sweeping the asteroid! Planetary heat loss is multiplied by 2.2x and carried Thermal Stones cool 1.8x faster. Keep your Central Thermal Core burning and shelter behind Insulated Tiles!"
+msgstr "猛烈的極地寒潮正席捲整顆星球！星球熱量流失暴增為 2.2 倍，隨身熱能石冷卻加速 1.8 倍。請務必維持中央能量塔持續燃燒並確保隔熱磚完整！"
+
+msgctxt "FROSTHEARTH.UI_TEXT.VANILLA_FIRE_NOTE"
+msgid "[Frost Hearth] Requires {0} g/s Oxygen (optional O2 Gas Pipe priority -> ambient air fallback) with conserved exhaust, suffocates without O2 (manual relight required), and emits {1}-tile firelight while active."
+msgstr "【冰封暖爐】運作時需消耗 {0} 克/秒氧氣（可選氧氣管優先 → 自動回退吸環境空氣）並等重排氣；缺氧熄火須手動重新點火，燃燒時會發出半徑 {1} 格標準照明。"
+
+msgctxt "FROSTHEARTH.UI_TEXT.VANILLA_FERMENT_NOTE"
+msgid "[Frost Hearth] Aerobic process requires {0} g/s Oxygen (optional O2 Gas Pipe priority -> ambient air fallback) with conserved CO2 exhaust; pauses automatically when O2 is low."
+msgstr "【冰封暖爐】有氧發酵需消耗 {0} 克/秒氧氣（可選氧氣管優先 → 自動回退吸環境空氣）並等重排 CO2；缺氧時自動暫停，復氧即恢復運作。"
+
+#. === PLIB MOD OPTIONS ===
+
+msgctxt "STRINGS.FROSTHEARTH.OPTIONS.CAT_VANILLA"
+msgid "Vanilla Hardcore Patches"
+msgstr "原版建築硬派改造"
+
+msgctxt "STRINGS.FROSTHEARTH.OPTIONS.CAT_PLANET"
+msgid "Planetary Heat Loss"
+msgstr "星球熱流失與極地寒潮"
+
+msgctxt "STRINGS.FROSTHEARTH.OPTIONS.CAT_BALANCE"
+msgid "Balance Multipliers"
+msgstr "全域數值倍率"
+
+msgctxt "STRINGS.FROSTHEARTH.OPTIONS.CAT_COMBUSTION"
+msgid "Combustion Rules"
+msgstr "燃燒與耗氧規則"
+
+msgctxt "STRINGS.FROSTHEARTH.OPTIONS.PATCH_CAMPFIRE_NAME"
+msgid "Hardcore Vanilla Wood Heater (Campfire)"
+msgstr "硬派原版柴火爐（耗氧＋縮光）"
+
+msgctxt "STRINGS.FROSTHEARTH.OPTIONS.PATCH_CAMPFIRE_DESC"
+msgid "Require O2 (piped or ambient), manual relight on extinction, and shrink light radius on DLC2 vanilla Wood Heater."
+msgstr "讓 DLC2 原版柴火爐需消耗氧氣（管線或環境）、缺氧熄火須手動重燃，並縮小其照明半徑。"
+
+msgctxt "STRINGS.FROSTHEARTH.OPTIONS.PATCH_ICEKETTLE_NAME"
+msgid "Hardcore Vanilla Ice Liquefier (Ice Kettle)"
+msgstr "硬派原版融冰壺（耗氧＋爐火光）"
+
+msgctxt "STRINGS.FROSTHEARTH.OPTIONS.PATCH_ICEKETTLE_DESC"
+msgid "Require O2, manual relight, and emit 2-tile firelight while DLC2 vanilla Ice Liquefier is actively burning wood."
+msgstr "讓 DLC2 原版融冰壺燒柴融冰時需消耗氧氣、缺氧須重燃，並發出 2 格爐火微光。"
+
+msgctxt "STRINGS.FROSTHEARTH.OPTIONS.PATCH_ALL_FIRE_NAME"
+msgid "Hardcore All Vanilla Fire Buildings"
+msgstr "全原版明火建築耗氧＋發光"
+
+msgctxt "STRINGS.FROSTHEARTH.OPTIONS.PATCH_ALL_FIRE_DESC"
+msgid "Require O2 (piped or ambient), manual relight, and emit Light2D firelight on all vanilla fuel-burning generators, Kiln, Gas Range, and Smoker."
+msgstr "讓所有原版燃煤／木／氣／油／氫／泥炭發電機、窯爐、燃氣灶台與煙燻爐皆需耗氧（支援可選氧氣管）並於燃燒時發光。"
+
+msgctxt "STRINGS.FROSTHEARTH.OPTIONS.PATCH_FERMENT_NAME"
+msgid "Aerobic Vanilla Fermentation & Compost"
+msgstr "原版發酵與堆肥有氧耗氧"
+
+msgctxt "STRINGS.FROSTHEARTH.OPTIONS.PATCH_FERMENT_DESC"
+msgid "Require O2 (piped or ambient) on vanilla Compost, Ethanol Distillery, and Fertilizer Synthesizer. Auto-pauses when O2 is low."
+msgstr "讓原版堆肥機、乙醇蒸餾器與肥料合成器需消耗氧氣（支援可選氧氣管），缺氧自動暫停、復氧續跑。"
+
+msgctxt "STRINGS.FROSTHEARTH.OPTIONS.CAMPFIRE_RANGE_NAME"
+msgid "Vanilla Campfire Light Radius"
+msgstr "原版柴火爐照明半徑（格）"
+
+msgctxt "STRINGS.FROSTHEARTH.OPTIONS.CAMPFIRE_RANGE_DESC"
+msgid "Light radius (tiles) for vanilla Wood Heater when the hardcore patch is enabled."
+msgstr "啟用硬派原版柴火爐補丁後的照明半徑（預設 2 格）。"
+
+msgctxt "STRINGS.FROSTHEARTH.OPTIONS.ENABLE_HEATLOSS_NAME"
+msgid "Enable Planetary Heat Loss"
+msgstr "啟用星球深空熱量流失"
+
+msgctxt "STRINGS.FROSTHEARTH.OPTIONS.ENABLE_HEATLOSS_DESC"
+msgid "Colonized rooms warmer than the Cold Floor continuously radiate heat into deep space, keeping your Thermal Core essential."
+msgstr "高於極寒基準溫度的已開發房間會持續向外輻射散熱，逼迫中央能量塔持續燃燒。"
+
+msgctxt "STRINGS.FROSTHEARTH.OPTIONS.COLD_FLOOR_NAME"
+msgid "Planetary Cold Floor (°C)"
+msgstr "星球極寒基準溫度（°C）"
+
+msgctxt "STRINGS.FROSTHEARTH.OPTIONS.COLD_FLOOR_DESC"
+msgid "Baseline temperature that unheated colonized rooms cool toward."
+msgstr "沒有熱源時，已開發房間最終會冷卻趨近的溫度底線（預設 -40°C）。"
+
+msgctxt "STRINGS.FROSTHEARTH.OPTIONS.HEATLOSS_MULT_NAME"
+msgid "Planetary Heat Loss Multiplier"
+msgstr "星球熱流失強度倍率"
+
+msgctxt "STRINGS.FROSTHEARTH.OPTIONS.HEATLOSS_MULT_DESC"
+msgid "Global intensity multiplier for planetary radiative cooling."
+msgstr "調整星球深空散熱的整體強度倍率（預設 1.0）。"
+
+msgctxt "STRINGS.FROSTHEARTH.OPTIONS.INSULATION_PCT_NAME"
+msgid "Insulated Tile Protection (%)"
+msgstr "隔熱磚最高保溫減免（%）"
+
+msgctxt "STRINGS.FROSTHEARTH.OPTIONS.INSULATION_PCT_DESC"
+msgid "Percentage of planetary heat loss blocked by a full Insulated Tile room enclosure (Drywall adds up to +10% extra)."
+msgstr "房間完整包覆隔熱磚時可抵消的熱流失百分比（預設 75%，背景乾牆額外最多 +10%）。"
+
+msgctxt "STRINGS.FROSTHEARTH.OPTIONS.ENABLE_WHITEOUT_NAME"
+msgid "Enable Polar Whiteout Storms"
+msgstr "啟用週期極地寒潮"
+
+msgctxt "STRINGS.FROSTHEARTH.OPTIONS.ENABLE_WHITEOUT_DESC"
+msgid "Every N cycles, a severe Polar Whiteout multiplies planetary heat loss by 2.2x and chills Thermal Stones 1.8x faster."
+msgstr "每隔固定週期觸發極地寒潮，期間星球散熱 ×2.2、隨身熱能石冷卻 ×1.8。"
+
+msgctxt "STRINGS.FROSTHEARTH.OPTIONS.WHITEOUT_INTERVAL_NAME"
+msgid "Whiteout Interval (Cycles)"
+msgstr "極地寒潮間隔（週期）"
+
+msgctxt "STRINGS.FROSTHEARTH.OPTIONS.WHITEOUT_INTERVAL_DESC"
+msgid "Cycles between Polar Whiteout storms (first storm arrives on this cycle)."
+msgstr "兩次極地寒潮之間的間隔週期數（預設每 20 週期一次）。"
+
+msgctxt "STRINGS.FROSTHEARTH.OPTIONS.WHITEOUT_DURATION_NAME"
+msgid "Whiteout Duration (Cycles)"
+msgstr "極地寒潮持續時間（週期）"
+
+msgctxt "STRINGS.FROSTHEARTH.OPTIONS.WHITEOUT_DURATION_DESC"
+msgid "How many cycles each Polar Whiteout storm lasts."
+msgstr "每次極地寒潮持續的週期數（預設 3 週期）。"
+
+msgctxt "STRINGS.FROSTHEARTH.OPTIONS.HEAT_MULT_NAME"
+msgid "Heat Output Multiplier"
+msgstr "本 MOD 建築產熱倍率"
+
+msgctxt "STRINGS.FROSTHEARTH.OPTIONS.HEAT_MULT_DESC"
+msgid "Global multiplier applied to heating output (DTU/s) of Frost Hearth buildings."
+msgstr "調整本模組所有取暖建築的總產熱倍率（預設 1.0）。"
+
+msgctxt "STRINGS.FROSTHEARTH.OPTIONS.O2_MULT_NAME"
+msgid "Oxygen Consumption Multiplier"
+msgstr "燃燒與發酵耗氧倍率"
+
+msgctxt "STRINGS.FROSTHEARTH.OPTIONS.O2_MULT_DESC"
+msgid "Global multiplier applied to O2 consumption of combustion and fermentation buildings."
+msgstr "調整所有燃燒與有氧發酵建築的氧氣消耗倍率（預設 1.0）。"
+
+msgctxt "STRINGS.FROSTHEARTH.OPTIONS.FUEL_MULT_NAME"
+msgid "Fuel Consumption Multiplier"
+msgstr "燃料消耗速率倍率"
+
+msgctxt "STRINGS.FROSTHEARTH.OPTIONS.FUEL_MULT_DESC"
+msgid "Global multiplier applied to fuel burn rate of Frost Hearth buildings."
+msgstr "調整本模組建築的燃料燃燒速度倍率（預設 1.0）。"
+
+msgctxt "STRINGS.FROSTHEARTH.OPTIONS.LIGHT_BONUS_NAME"
+msgid "Light Radius Bonus"
+msgstr "照明半徑微調（格）"
+
+msgctxt "STRINGS.FROSTHEARTH.OPTIONS.LIGHT_BONUS_DESC"
+msgid "Flat tile bonus (or penalty) added to Light2D radius of Frost Hearth & patched fire buildings."
+msgstr "統一增減本模組與明火補丁的 Light2D 光照半徑格數（預設 0）。"
+
+msgctxt "STRINGS.FROSTHEARTH.OPTIONS.MIN_O2_NAME"
+msgid "Minimum O2 Pressure (kg/tile)"
+msgstr "最低助燃環境氧氣氣壓（kg/格）"
+
+msgctxt "STRINGS.FROSTHEARTH.OPTIONS.MIN_O2_DESC"
+msgid "Ambient Oxygen mass (kg/tile) required to sustain open-flame combustion or aerobic fermentation."
+msgstr "未接氧氣管時，維持燃燒或有氧發酵所需的最低周圍氧氣質量（預設 0.15 kg/格）。"

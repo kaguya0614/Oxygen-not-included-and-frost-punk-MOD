@@ -1,0 +1,6 @@
+supportedContent: ALL
+requiredDlcIds:
+  - DLC2_ID
+minimumSupportedBuild: 622222
+APIVersion: 2
+version: "0.7.2"

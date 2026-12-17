@@ -21,7 +21,7 @@ namespace FrostHearth.Core
             public int NextRefreshTick;
         }
 
-        private const float BaseNewtonianCoeff = 0.0045f; // kDTU / (s * cell * K) -> ~28 kDTU/s per 100 uninsulated tiles @ 22°C
+        private const float BaseNewtonianCoeff = 0.0022f; // Balanced: ~13.5 kDTU/s per 100 uninsulated tiles @ 22°C; ~1.6-3.4 kDTU/s insulated
         private const float WhiteoutHeatMultiplier = 2.2f;
         private const float MaxTempDropPerTickK = 4.0f;
         private const int MaxPlanetaryCallsPerTick = 96;
@@ -143,7 +143,10 @@ namespace FrostHearth.Core
                 return;
 
             float coldFloorK = Mathf.Clamp(opts.PlanetaryColdFloorC + 273.15f, 150f, 273.15f);
-            float globalMult = opts.PlanetaryHeatLossMultiplier * (IsWhiteoutActive ? WhiteoutHeatMultiplier : 1.0f);
+            // Gentle early-game ramp (Cycles 1-10: 25% -> 100%) so Day 1 Ceres isn't punished before Insulated Tiles are researched
+            int cycle = GameClock.Instance != null ? GameClock.Instance.GetCycle() + 1 : 10;
+            float earlyRamp = cycle >= 10 ? 1.0f : Mathf.Lerp(0.25f, 1.0f, (cycle - 1) / 9f);
+            float globalMult = opts.PlanetaryHeatLossMultiplier * earlyRamp * (IsWhiteoutActive ? WhiteoutHeatMultiplier : 1.0f);
             float maxTileReduction = Mathf.Clamp(opts.InsulatedTileReductionPercent / 100f, 0.1f, 0.85f);
 
             int callsUsed = 0;

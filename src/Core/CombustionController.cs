@@ -36,13 +36,16 @@ namespace FrostHearth.Core
         private float lowOxygenSeconds;
         private bool isBurningNow;
         private bool hasLowOxygenNow;
+        private bool hasNoFuelNow;
 
         private Guid needsRelightHandle;
         private Guid lowOxygenHandle;
+        private Guid noFuelHandle;
         private Guid burningHandle;
 
         private bool lastStatusNeedsRelight;
         private bool lastStatusLowO2;
+        private bool lastStatusNoFuel;
         private bool lastStatusBurning;
 
         private int lastLightRange = -1;
@@ -123,6 +126,7 @@ namespace FrostHearth.Core
         {
             isBurningNow = false;
             hasLowOxygenNow = false;
+            hasNoFuelNow = false;
             needsRelight = false;
             lowOxygenSeconds = 0f;
             relightWorkable?.CancelRelightChore();
@@ -174,6 +178,7 @@ namespace FrostHearth.Core
                 out int ambientO2Cell);
 
             hasLowOxygenNow = wantsToBurn && hasFuel && !hasOxygen;
+            hasNoFuelNow = wantsToBurn && !hasFuel;
 
             if (!wantsToBurn)
             {
@@ -181,7 +186,7 @@ namespace FrostHearth.Core
                 lowOxygenSeconds = 0f;
                 relightWorkable?.CancelRelightChore("NotWanted");
                 SetLightState(false, 0, 0, lightColor);
-                UpdateStatusItems(null);
+                UpdateStatusItems(burningInfo);
                 return false;
             }
 
@@ -194,7 +199,7 @@ namespace FrostHearth.Core
                 lowOxygenSeconds = 0f;
                 relightWorkable?.CancelRelightChore("NoFuel");
                 SetLightState(false, 0, 0, lightColor);
-                UpdateStatusItems(null);
+                UpdateStatusItems(burningInfo);
                 return false;
             }
 
@@ -368,6 +373,13 @@ namespace FrostHearth.Core
             {
                 lastStatusLowO2 = hasLowOxygenNow;
                 lowOxygenHandle = selectable.ToggleStatusItem(FrostHearthStatusItems.LowOxygen, lowOxygenHandle, hasLowOxygenNow);
+            }
+
+            bool showNoFuel = hasNoFuelNow && burningInfo != null;
+            if (lastStatusNoFuel != showNoFuel)
+            {
+                lastStatusNoFuel = showNoFuel;
+                noFuelHandle = selectable.ToggleStatusItem(FrostHearthStatusItems.NoFuel, noFuelHandle, showNoFuel, burningInfo);
             }
 
             bool showBurning = isBurningNow && burningInfo != null;

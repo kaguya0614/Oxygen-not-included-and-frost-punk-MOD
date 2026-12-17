@@ -1,31 +1,18 @@
-# Frost Hearth（冰封暖爐）— [已封存 / Archived]
+# Frost Hearth（冰封暖爐）
 
-> **狀態**：**已封存（v0.7.2-archived）**  
-> 本專案為 *Oxygen Not Included*（`U60-766861+` / 寒霜行星包 `DLC2`）之原型模組開發紀錄。因實測後認為《冰汽時代》式玩法與《缺氧》原生物理與遊戲節奏契合度不佳，決定於 `v0.7.2` 停止開發並封存留檔。
+> **目標版本**：*Oxygen Not Included* `U60-766861+`（需安裝寒霜行星包 `DLC2`）  
+> **目前版本**：`v0.8.0`（完整 21 棟建築機制 + 原版 14 棟硬派補丁 + 繁體中文 + 首批 7 棟自繪動畫與封面，持續補齊其餘 14 棟專屬美術至 `v1.0.0`）
 
-## 專案內容總覽
+## 核心特色
 
 - **21 棟自訂建築**（`src/Buildings/`）：
-  - 前哨燃火盆（`ExpeditionBrazier`）
-  - 0～4 階谷神星融冰機（`IceMelterT0` ～ `IceMelterT4`）
-  - 1～4 階中央能量塔（`ThermalCoreT1` ～ `ThermalCoreT4`）
-  - 水暖／蒸氣散熱柱（`HydronicRadiator`、`SteamRadiator`）
-  - 背景層工業廢熱熱泵（`ThermalScavenger`）
-  - 休憩火塘＋共用熱能石池與檢查點（`CommunalHearth`、`ThermalStoneCheckpoint`）
-  - 1～4 階定向探照燈（`SearchlightT1` ～ `SearchlightT4`）
-  - 自動堆肥機與無菌軟泥培養器（`AutoComposter`、`SlimeCultivator`）
-- **核心系統**（`src/Core/`、`src/Patches/`）：
-  - 100% 質量守恆燃燒與氧氣管線優先／環境補吸（`CombustionController`、`OxygenIntakeHelper`）
-  - 360° 直接氣體供暖與隔熱磚阻隔（`DirectAirThermalZone`）
-  - 星球熱量流失與極地寒潮系統（`PlanetaryHeatDrainManager`）
-  - 14 棟原版／DLC 燃火與有氧發酵建築補丁（`VanillaHardcorePatches`）
-  - 100% 繁體中文本地化（`assets/strings/zh_hant.po`）
-- **美術與工具**（`assets/`、`tools/`）：
-  - 7 棟自製 ONI `KAnim`（`BILD v10` + `ANIM v5`）與模組封面 `assets/preview.png`
-  - C# 貼圖轉 ONI `KAnim` 編譯工具（`tools/KanimBuilder.cs`）
-  - 自動建置、稽核與部署腳本（`scripts/deploy.ps1`、`scripts/verify_build.ps1`）
-
-## 封存備註
-
-- 已自本機 ONI `mods/Dev/oni-frost-hearth` 移除，避免遊戲誤載。
-- 編譯產物、NuGet 套件與 ONI 本體參考 DLL 皆已透過 `.gitignore` 排除，僅保留完整原始碼、設計文件與素材資產於 Git 紀錄中。
+  - **前哨燃火盆**：開局免電取暖＋照明＋`WarmthProvider` 溫暖光環，支援木／煤／動物油脂。
+  - **0～4 階谷神星融冰機**：免電原始融冰鍋 T0 → 強化燃燒爐 T1 → 電熱機 T2 → 廢熱熱交換 T3 → 運輸軌電弧核心 T4（支援 5 種冰種篩選、保留病菌、液管直出）。
+  - **1～4 階中央能量塔**：T1 木／煤 → T2 天然氣／氫氣 → T3 石油／乙醇 → T4 純電 1200W／氫氧超燃雙模式；360° 直接氣體供暖穿透普通樓板、遇隔熱磚鎖溫。
+  - **水暖／蒸氣散熱柱＋工業廢熱熱泵**：硬派能量守恆管網供暖，高溫自帶防黑紅光。
+  - **休憩火塘＋暖石池與暖石檢查點**：零裝備格衝突隨身暖石系統，相容頭燈／氣壓服檢查點。
+  - **1～4 階定向探照燈**：牆／地／天花板任意安裝、四向照射、寬 4 格長 10/20/30/40 格。
+  - **自動堆肥機與無菌軟泥培養器**：100% 質量守恆有氧堆肥與軟泥培養。
+- **100% 嚴格質量守恆 & 氧氣雙重供給**：所有明火與有氧發酵設備皆支援可選氧氣管優先、斷氣自動改吸環境氧氣，且總排出質量＝總消耗燃料＋氧氣質量。
+- **星球熱流失與極地寒潮**：前期 1～10 週期柔和過渡，中後期靠隔熱磚（最高阻擋 88%）與中央能量塔撐過 2.2 倍極地寒潮。
+- **完整相容 `Fear the Darkness`**：100% 使用標準 `Light2D`，絕不魔改底層光照與戰爭迷霧。

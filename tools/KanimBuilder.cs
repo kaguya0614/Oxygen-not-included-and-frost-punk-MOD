@@ -96,8 +96,8 @@ public static class KanimBuilder
             frames[4] = CreateAnimatedActiveFrame(cleanSprite, glowMode, 2);
             frames[5] = CreateAnimatedActiveFrame(cleanSprite, glowMode, 3);
 
-            // Dedicated miniature UI icon (max 72x64 px, matching vanilla Campfire build menu icon size!)
-            Bitmap uiIcon = CreateMiniatureUiIcon(cleanSprite, 72, 64);
+            // Dedicated crisp UI icon (max 190x175 px & 190x175 KAnim units — exact match to vanilla Campfire/IceKettle build menu!)
+            Bitmap uiIcon = CreateMiniatureUiIcon(cleanSprite, 190, 175);
 
             int pad = 6;
             int cols = 3;

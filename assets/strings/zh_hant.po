@@ -277,6 +277,14 @@ msgctxt "STRINGS.BUILDING.STATUSITEMS.FROSTHEARTH_LOWOXYGEN.TOOLTIP"
 msgid "Surrounding Oxygen pressure is too low to sustain open-flame combustion. Ventilate this area or the flame will suffocate."
 msgstr "周圍氧氣氣壓過低，無法維持明火燃燒。請加強通風，否則火焰將會窒息熄滅。"
 
+msgctxt "STRINGS.BUILDING.STATUSITEMS.FROSTHEARTH_NOFUEL.NAME"
+msgid "Awaiting Fuel ({FUEL})"
+msgstr "缺少燃料：{FUEL}"
+
+msgctxt "STRINGS.BUILDING.STATUSITEMS.FROSTHEARTH_NOFUEL.TOOLTIP"
+msgid "This heater currently has no {FUEL} stored. Supply {FUEL} (or switch fuel type in the side screen) to ignite and radiate warmth."
+msgstr "此設備目前沒有足夠的 {FUEL}。請供應 {FUEL}，或於側邊欄切換成手邊現有的燃料即可自動點火發熱。"
+
 msgctxt "STRINGS.BUILDING.STATUSITEMS.FROSTHEARTH_BURNING.NAME"
 msgid "Burning {FUEL}"
 msgstr "燃燒中：{FUEL}"

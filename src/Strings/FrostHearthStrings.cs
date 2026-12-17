@@ -173,6 +173,12 @@ namespace FrostHearth.Strings
                     public static LocString TOOLTIP = "Surrounding Oxygen pressure is too low to sustain open-flame combustion. Ventilate this area or the flame will suffocate.";
                 }
 
+                public static class FROSTHEARTH_NOFUEL
+                {
+                    public static LocString NAME = "Awaiting Fuel ({FUEL})";
+                    public static LocString TOOLTIP = "This heater currently has no {FUEL} stored. Supply {FUEL} (or switch fuel type in the side screen) to ignite and radiate warmth.";
+                }
+
                 public static class FROSTHEARTH_BURNING
                 {
                     public static LocString NAME = "Burning {FUEL}";

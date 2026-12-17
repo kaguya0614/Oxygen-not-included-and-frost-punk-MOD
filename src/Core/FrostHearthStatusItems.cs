@@ -4,6 +4,7 @@ namespace FrostHearth.Core
     {
         public static StatusItem NeedsRelight { get; private set; }
         public static StatusItem LowOxygen { get; private set; }
+        public static StatusItem NoFuel { get; private set; }
         public static StatusItem Burning { get; private set; }
         public static StatusItem Melting { get; private set; }
         public static StatusItem RadiatorGlow { get; private set; }
@@ -38,6 +39,22 @@ namespace FrostHearth.Core
                 NotificationType.Bad,
                 false,
                 OverlayModes.Oxygen.ID));
+
+            NoFuel = items.Add(new StatusItem(
+                "FROSTHEARTH_NOFUEL",
+                "BUILDING",
+                "status_item_exclamation",
+                StatusItem.IconType.Exclamation,
+                NotificationType.BadMinor,
+                false,
+                OverlayModes.None.ID));
+
+            NoFuel.resolveStringCallback = (str, data) =>
+            {
+                if (data is BurningStatusData info && !string.IsNullOrEmpty(info.FuelName))
+                    return str.Replace("{FUEL}", info.FuelName);
+                return str.Replace("{FUEL}", "?");
+            };
 
             Burning = items.Add(new StatusItem(
                 "FROSTHEARTH_BURNING",

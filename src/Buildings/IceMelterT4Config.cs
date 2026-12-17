@@ -18,7 +18,7 @@ namespace FrostHearth.Buildings
                 id: ID,
                 width: 3,
                 height: 3,
-                anim: "metalrefinery_kanim",
+                anim: "fh_icemelter_t4_kanim",
                 hitpoints: BUILDINGS.HITPOINTS.TIER3,
                 construction_time: BUILDINGS.CONSTRUCTION_TIME_SECONDS.TIER4,
                 construction_mass: BUILDINGS.CONSTRUCTION_MASS_KG.TIER5,

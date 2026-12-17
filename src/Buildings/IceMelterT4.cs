@@ -48,7 +48,7 @@ namespace FrostHearth.Buildings
         {
             base.OnSpawn();
             ResolveStorages();
-            IceMelterHelper.ApplyTintSafe(kbac, new Color(0.65f, 0.88f, 1.0f, 1.0f));
+            IceMelterHelper.ApplyTintSafe(kbac, Color.white);
 
             targetOutputTempC = Mathf.Clamp(targetOutputTempC, MinTargetTempC, MaxTargetTempC);
 

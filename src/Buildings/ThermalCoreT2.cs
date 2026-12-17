@@ -44,7 +44,7 @@ namespace FrostHearth.Buildings
         protected override void OnSpawn()
         {
             base.OnSpawn();
-            IceMelterHelper.ApplyTintSafe(kbac, new Color(1.0f, 0.90f, 0.70f, 1.0f));
+            IceMelterHelper.ApplyTintSafe(kbac, Color.white);
 
             if (selectedGas != MethaneTag && selectedGas != HydrogenTag)
                 selectedGas = MethaneTag;

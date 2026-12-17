@@ -50,7 +50,7 @@ namespace FrostHearth.Buildings
         {
             base.OnSpawn();
             ResolveStorages();
-            IceMelterHelper.ApplyTintSafe(kbac, new Color(1.0f, 0.86f, 0.72f, 1.0f));
+            IceMelterHelper.ApplyTintSafe(kbac, Color.white);
 
             if (selectedFuel != WoodTag && selectedFuel != CoalTag && selectedFuel != TallowTag)
                 selectedFuel = WoodTag;

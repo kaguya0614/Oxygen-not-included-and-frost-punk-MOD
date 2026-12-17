@@ -34,7 +34,7 @@ namespace FrostHearth.Buildings
             base.OnSpawn();
             ResolveStorages();
             cachedCells = building != null ? building.PlacementCells : new[] { Grid.PosToCell(this) };
-            IceMelterHelper.ApplyTintSafe(kbac, new Color(0.58f, 0.78f, 0.96f, 1.0f));
+            IceMelterHelper.ApplyTintSafe(kbac, Color.white);
         }
 
         private void ResolveStorages()

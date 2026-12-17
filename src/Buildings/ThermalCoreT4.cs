@@ -53,7 +53,7 @@ namespace FrostHearth.Buildings
         protected override void OnSpawn()
         {
             base.OnSpawn();
-            IceMelterHelper.ApplyTintSafe(kbac, new Color(0.76f, 0.94f, 1.0f, 1.0f));
+            IceMelterHelper.ApplyTintSafe(kbac, Color.white);
 
             if (selectedMode != ElectricModeTag && selectedMode != HydrogenModeTag)
                 selectedMode = ElectricModeTag;

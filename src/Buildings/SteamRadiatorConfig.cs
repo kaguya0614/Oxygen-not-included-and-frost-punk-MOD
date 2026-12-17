@@ -15,7 +15,7 @@ namespace FrostHearth.Buildings
                 id: ID,
                 width: 2,
                 height: 2,
-                anim: "airconditioner_kanim",
+                anim: "fh_radiator_steam_kanim",
                 hitpoints: BUILDINGS.HITPOINTS.TIER2,
                 construction_time: BUILDINGS.CONSTRUCTION_TIME_SECONDS.TIER2,
                 construction_mass: BUILDINGS.CONSTRUCTION_MASS_KG.TIER3,
@@ -88,7 +88,7 @@ namespace FrostHearth.Buildings
             rad.BaseGlowRange = 4;
             rad.GlowLux = 600;
             rad.MaxTransferKdtuPerSec = 22f;
-            rad.TintColor = new Color(1.0f, 0.65f, 0.45f, 1.0f);
+            rad.TintColor = Color.white;
         }
 
         public override void DoPostConfigureComplete(GameObject go)

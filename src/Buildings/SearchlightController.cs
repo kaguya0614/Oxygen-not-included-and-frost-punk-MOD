@@ -57,7 +57,7 @@ namespace FrostHearth.Buildings
 
         [Serialize] private int savedDirection = -1;
 
-        private DiscreteShadowCaster.Direction currentDirection = DiscreteShadowCaster.Direction.South;
+        private DiscreteShadowCaster.Direction currentDirection = DiscreteShadowCaster.Direction.North;
 
         protected override void OnPrefabInit()
         {
@@ -158,12 +158,13 @@ namespace FrostHearth.Buildings
 
         public static DiscreteShadowCaster.Direction OrientationToDirection(Orientation orientation)
         {
+            // Custom fh_searchlight_t1..t4 sprites point straight UP (North) at Neutral orientation
             switch (orientation)
             {
-                case Orientation.R90: return DiscreteShadowCaster.Direction.West;
-                case Orientation.R180: return DiscreteShadowCaster.Direction.North;
-                case Orientation.R270: return DiscreteShadowCaster.Direction.East;
-                default: return DiscreteShadowCaster.Direction.South;
+                case Orientation.R90: return DiscreteShadowCaster.Direction.East;
+                case Orientation.R180: return DiscreteShadowCaster.Direction.South;
+                case Orientation.R270: return DiscreteShadowCaster.Direction.West;
+                default: return DiscreteShadowCaster.Direction.North;
             }
         }
 

@@ -32,7 +32,7 @@ namespace FrostHearth.Buildings
         {
             base.OnSpawn();
             ResolveStorages();
-            IceMelterHelper.ApplyTintSafe(kbac, new Color(0.76f, 0.90f, 1.0f, 1.0f));
+            IceMelterHelper.ApplyTintSafe(kbac, Color.white);
 
             if (!initializedDefaultFilter && flatFilter != null)
             {

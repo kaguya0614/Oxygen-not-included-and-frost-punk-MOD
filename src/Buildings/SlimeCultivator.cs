@@ -57,7 +57,7 @@ namespace FrostHearth.Buildings
             oxygenPipeStorage = OxygenIntakeHelper.FindOxygenPipeStorage(gameObject);
             oxygenStorageSearched = true;
             cachedEmitCell = ResolveEmitCell();
-            IceMelterHelper.ApplyTintSafe(kbac, new Color(0.72f, 0.96f, 0.78f, 1.0f));
+            IceMelterHelper.ApplyTintSafe(kbac, Color.white);
             UpdateVisuals(false, force: true);
         }
 
